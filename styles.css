@@ -119,6 +119,17 @@ a { color: inherit; text-decoration: none; }
 .story-content > p:nth-of-type(2) { margin-top: 24px; }
 .story-content .dark { align-self: flex-start; margin-top: 12px; border-color: #8d8d81; }
 
+.coffee-section { padding: 90px 5.5% 100px; background: var(--paper); }
+.coffee-heading { max-width: 1180px; margin: 0 auto 38px; display: flex; align-items: end; justify-content: space-between; }
+.coffee-heading h2 { margin: 0; font-family: "Noto Serif TC", serif; font-size: clamp(36px, 4vw, 52px); }
+.coffee-heading > p { max-width: 380px; margin: 0 0 4px; color: #77786f; font-size: 14px; line-height: 1.8; }
+.coffee-grid { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 22px; }
+.coffee-item { min-height: 112px; display: grid; grid-template-columns: 58px 1fr auto; align-items: center; gap: 18px; padding: 18px 22px; border: 1px solid #ebe6da; background: var(--cream); }
+.coffee-icon { width: 58px; height: 58px; display: grid; place-items: center; border: 1px solid #d3cdbc; border-radius: 50%; font-size: 25px; }
+.coffee-item h3 { margin: 0 0 7px; font-family: "Noto Serif TC", serif; font-size: 20px; }
+.coffee-item p { margin: 0; color: #77786f; font-size: 12px; }
+.coffee-item strong { color: var(--clay); white-space: nowrap; font-family: "Noto Serif TC", serif; font-size: 16px; }
+
 .visit { min-height: 290px; display: grid; grid-template-columns: 44% 56%; align-items: center; padding: 55px 8%; background: var(--sage); }
 .visit h2 { font-size: clamp(38px, 4vw, 52px); }
 .visit-form { display: grid; grid-template-columns: 1fr 1fr auto; align-items: end; gap: 14px; }
@@ -149,10 +160,11 @@ footer p { font-size: 11px; letter-spacing: 1px; }
   .hero-content { min-height: 480px; padding: 60px 8%; }
   .hero-image { min-height: 480px; }
   .cat-grid { grid-template-columns: repeat(2, 1fr); }
-  .cat-card:last-child { display: none; }
   .story { grid-template-columns: 1fr; }
   .story-image { min-height: 480px; }
   .quote-card { right: 30px; }
+  .coffee-heading { align-items: flex-start; flex-direction: column; gap: 18px; }
+  .coffee-grid { grid-template-columns: 1fr; }
   .visit { grid-template-columns: 1fr; gap: 30px; }
 }
 
