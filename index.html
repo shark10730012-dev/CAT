@@ -27,6 +27,7 @@
       <a href="#stray-cats">流浪貓領養</a>
       <a href="#story">咖啡廳故事</a>
       <a href="#coffee">咖啡品項</a>
+      <a href="#christmas">過年活動</a>
       <a href="#visit">預約來訪</a>
     </nav>
     <button class="menu-button" type="button" aria-label="開啟選單" aria-expanded="false">
@@ -35,6 +36,13 @@
   </header>
 
   <main>
+    <aside class="christmas-banner" id="christmas" aria-label="過年活動">
+      <span aria-hidden="true">🏮</span>
+      <p><strong>新春暖心限定</strong> · 任飲第二杯享 85 折，新的一年一起為牠找個家。</p>
+      <a href="#coffee">查看優惠 <span>→</span></a>
+      <span class="banner-cat" aria-hidden="true">ฅ^•ﻌ•^ฅ</span>
+    </aside>
+
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-content">
         <p class="eyebrow">A COZY PLACE FOR EVERY SOUL</p>
@@ -46,6 +54,12 @@
         </div>
       </div>
       <div class="hero-image" role="img" aria-label="咖啡廳裡的貓咪">
+        <span class="hero-cat-sticker hero-cat-one" aria-hidden="true">🐱</span>
+        <span class="hero-cat-sticker hero-cat-two" aria-hidden="true">🧧🐾</span>
+        <span class="spring-couplet spring-couplet-left" aria-hidden="true">貓來福至</span>
+        <span class="spring-couplet spring-couplet-right" aria-hidden="true">咖香迎春</span>
+        <span class="lantern lantern-left" aria-hidden="true">燈</span>
+        <span class="lantern lantern-right" aria-hidden="true">福</span>
         <div class="hero-badge">
           <span>現在有</span>
           <strong>12</strong>
@@ -70,7 +84,7 @@
       <div class="cat-grid">
         <article class="cat-card" data-type="adult">
           <div class="cat-photo">
-            <img src="https://images.unsplash.com/photo-1543852786-1cf8cd4a0b0e?auto=format&fit=crop&w=900&q=85" alt="橘虎斑貓咪路">
+            <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=900&q=85" alt="橘虎斑貓咪路">
             <span class="status">溫柔親人</span>
             <button class="heart" type="button" aria-label="收藏咪路" aria-pressed="false">♡</button>
           </div>
@@ -122,7 +136,7 @@
 
         <article class="cat-card" data-type="kitten">
           <div class="cat-photo">
-            <img src="https://images.unsplash.com/photo-1576495199011-5fba2e7d5b7a?auto=format&fit=crop&w=900&q=85" alt="暹羅貓糯糯">
+            <img src="https://images.unsplash.com/photo-1595433707802-6b2626ef1c91?auto=format&fit=crop&w=900&q=85" alt="暹羅貓糯糯">
             <span class="status">愛聊天</span>
             <button class="heart" type="button" aria-label="收藏糯糯" aria-pressed="false">♡</button>
           </div>
@@ -156,6 +170,14 @@
         </div>
         <p>牠們曾獨自在街頭生活，如今正在尋找一個願意陪伴、溫柔接納牠們的家。</p>
       </div>
+
+      <aside class="adoption-notice">
+        <div>
+          <span class="adoption-badge" aria-hidden="true">新春送養文</span>
+          <h3>新的一年，牠想要的是一個家。</h3>
+        </div>
+        <p>牠們不需要昂貴禮物，只盼有一個安全角落、固定的餐食、溫柔的陪伴，以及永遠不會遺棄牠們的承諾。領養前請確認全家成員與居住環境能長期負責，送養後也歡迎回報牠的生活近況。</p>
+      </aside>
 
       <div class="stray-grid">
         <article class="stray-card">
@@ -255,6 +277,19 @@
         </article>
       </div>
 
+      <aside class="christmas-promo">
+        <div>
+          <span aria-hidden="true">🏮</span>
+          <div>
+            <p class="eyebrow">LUNAR NEW YEAR SPECIAL</p>
+            <h3>新春咖啡雙人套餐</h3>
+          </div>
+        </div>
+        <p>任選兩杯手沖或拿鐵，贈招財餅乾一份，並可獲得限量貓咪新春紅包卡。</p>
+        <strong>NT$ 299 起</strong>
+        <a href="#visit">預約新春時光 <span>→</span></a>
+      </aside>
+
       <div class="coffee-price-wrap">
         <h3>內用與外帶價目表</h3>
         <table class="coffee-price-table">
@@ -273,6 +308,56 @@
           </tbody>
         </table>
         <p class="eco-note"><strong>愛護地球提醒：</strong>請攜帶環保杯享外帶折扣，減少一次性杯具與塑膠吸管的使用；館內自備容器也歡迎。</p>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="reviews" aria-labelledby="reviews-title">
+      <div class="reviews-heading">
+        <div>
+          <p class="eyebrow">GUEST STORIES</p>
+          <h2 id="reviews-title">用餐過的客人怎麼說</h2>
+        </div>
+        <span class="review-rating" aria-label="平均評分 4.8 分"><strong>4.8</strong> / 5 <small>顧客平均評分</small></span>
+      </div>
+
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="review-cat" aria-hidden="true">ฅ•ω•ฅ</div>
+          <div class="review-stars" aria-label="五星評價">★★★★★</div>
+          <blockquote>「貓咪都很親人，咖啡香氣剛好不會太苦，坐下來一整個下午都捨不得離開。」</blockquote>
+          <p><strong>林小姐</strong><span>兩人內用 · 2026/12</span></p>
+        </article>
+        <article class="review-card">
+          <div class="review-cat" aria-hidden="true">=^･ω･^=</div>
+          <div class="review-stars" aria-label="四星評價">★★★★<span>☆</span></div>
+          <blockquote>「服務很細心，也會提醒不要打擾休息中的貓咪。手沖咖啡很好喝，假日座位有點難訂。」</blockquote>
+          <p><strong>阿哲</strong><span>單人外帶 · 2026/11</span></p>
+        </article>
+        <article class="review-card">
+          <div class="review-cat" aria-hidden="true">(´｡• ᵕ •｡`)</div>
+          <div class="review-stars" aria-label="五星評價">★★★★★</div>
+          <blockquote>「新春燈籠與春聯很有節慶感，店員講解領養流程很溫柔，環境乾淨，貓咪看起來也很自在。」</blockquote>
+          <p><strong>小晴</strong><span>領養諮詢 · 2026/12</span></p>
+        </article>
+      </div>
+
+      <div class="experience-grid">
+        <article class="experience-card pros">
+          <h3><span aria-hidden="true">🌿</span> 優點</h3>
+          <ul>
+            <li>環境明亮、空間整潔，貓咪休息區與用餐區動線清楚。</li>
+            <li>咖啡豆香氣足、拿鐵口感順，飲品選擇適合長時間放鬆。</li>
+            <li>店員友善且重視動物福利，能清楚說明領養狀況。</li>
+          </ul>
+        </article>
+        <article class="experience-card cons">
+          <h3><span aria-hidden="true">📝</span> 可改善之處</h3>
+          <ul>
+            <li>假日人潮較多，尖峰時段可能需要排隊或預約等位。</li>
+            <li>部分餐點份量較輕，可增加飽足感選項與簡餐種類。</li>
+            <li>希望放慢座位輪替節奏，讓內用客人與貓咪都有充足休息。</li>
+          </ul>
+        </article>
       </div>
     </section>
 
