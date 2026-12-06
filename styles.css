@@ -124,11 +124,18 @@ a { color: inherit; text-decoration: none; }
 .coffee-heading h2 { margin: 0; font-family: "Noto Serif TC", serif; font-size: clamp(36px, 4vw, 52px); }
 .coffee-heading > p { max-width: 380px; margin: 0 0 4px; color: #77786f; font-size: 14px; line-height: 1.8; }
 .coffee-grid { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 22px; }
-.coffee-item { min-height: 112px; display: grid; grid-template-columns: 58px 1fr auto; align-items: center; gap: 18px; padding: 18px 22px; border: 1px solid #ebe6da; background: var(--cream); }
-.coffee-icon { width: 58px; height: 58px; display: grid; place-items: center; border: 1px solid #d3cdbc; border-radius: 50%; font-size: 25px; }
+.coffee-item { min-height: 112px; display: grid; grid-template-columns: 86px 1fr auto; align-items: center; gap: 18px; padding: 13px 18px; border: 1px solid #ebe6da; background: var(--cream); }
+.coffee-photo { width: 86px; height: 86px; object-fit: cover; border-radius: 50%; }
 .coffee-item h3 { margin: 0 0 7px; font-family: "Noto Serif TC", serif; font-size: 20px; }
 .coffee-item p { margin: 0; color: #77786f; font-size: 12px; }
 .coffee-item strong { color: var(--clay); white-space: nowrap; font-family: "Noto Serif TC", serif; font-size: 16px; }
+.coffee-price-wrap { max-width: 1180px; margin: 32px auto 0; }
+.coffee-price-wrap h3 { margin: 0 0 14px; font-family: "Noto Serif TC", serif; font-size: 24px; }
+.coffee-price-table { width: 100%; border-collapse: collapse; background: var(--cream); }
+.coffee-price-table th, .coffee-price-table td { padding: 14px 18px; border: 1px solid #ded8cb; text-align: center; }
+.coffee-price-table th { color: white; background: var(--olive); font-size: 13px; }
+.coffee-price-table td:first-child, .coffee-price-table th:first-child { text-align: left; }
+.eco-note { margin: 14px 0 0; padding: 13px 16px; border-left: 4px solid var(--olive); background: var(--sage); color: #5f6455; font-size: 13px; line-height: 1.8; }
 
 .visit { min-height: 290px; display: grid; grid-template-columns: 44% 56%; align-items: center; padding: 55px 8%; background: var(--sage); }
 .visit h2 { font-size: clamp(38px, 4vw, 52px); }
