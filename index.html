@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="喵然生活貓咪咖啡廳與領養中心">
+  <title>喵然生活｜貓咪咖啡廳・領養中心</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="brand" href="#top" aria-label="回到首頁">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M9 19 13 6l9 8h5l9-8 3 13c3 6 1 15-7 19-7 4-19 2-24-5-4-6-3-11-0-14Z"/><path d="M18 28c2 2 4 3 6 3s4-1 6-3M21 22l3 2 3-2M18 36c3 2 9 2 12 0"/></svg>
+      </span>
+      <span>
+        <strong>喵然生活</strong>
+        <small>CATS &amp; COFFEE</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主要導覽">
+      <a class="active" href="#top">首頁</a>
+      <a href="#cats">領養貓咪</a>
+      <a href="#story">咖啡廳故事</a>
+      <a href="#visit">預約來訪</a>
+    </nav>
+    <button class="menu-button" type="button" aria-label="開啟選單" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">A COZY PLACE FOR EVERY SOUL</p>
+        <h1 id="hero-title">遇見一杯咖啡<br>遇見一個<span>牠</span></h1>
+        <p class="hero-copy">在香氣與療癒中，認識等待認真生活的毛孩。<br>也許今天，就是你們的第一天。</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#cats">認養毛孩 <span>→</span></a>
+          <a class="text-link" href="#visit">預約咖啡時光 <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-image" role="img" aria-label="咖啡廳裡的貓咪">
+        <div class="hero-badge">
+          <span>現在有</span>
+          <strong>12</strong>
+          <span>隻等待中</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cats-section" id="cats" aria-labelledby="cats-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">MEET YOUR FAMILY</p>
+          <h2 id="cats-title">正在等你的貓咪</h2>
+        </div>
+        <div class="filters" aria-label="貓咪篩選">
+          <button class="filter active" type="button" data-filter="all">全部</button>
+          <button class="filter" type="button" data-filter="kitten">幼貓</button>
+          <button class="filter" type="button" data-filter="adult">成年貓</button>
+        </div>
+      </div>
+
+      <div class="cat-grid">
+        <article class="cat-card" data-type="adult">
+          <div class="cat-photo">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=900&q=85" alt="橘貓咪路">
+            <span class="status">溫柔親人</span>
+            <button class="heart" type="button" aria-label="收藏咪路" aria-pressed="false">♡</button>
+          </div>
+          <div class="cat-info">
+            <div><h3>咪路</h3><span>2 歲 · 公</span></div>
+            <p>最喜歡窩在窗邊曬太陽，偶爾會用肉球敲你的心。</p>
+            <button class="cat-more" type="button" data-cat="咪路">認識咪路 <span>→</span></button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-type="adult">
+          <div class="cat-photo">
+            <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=900&q=85" alt="玳瑁貓小荳">
+            <span class="status">活潑好奇</span>
+            <button class="heart" type="button" aria-label="收藏小荳" aria-pressed="false">♡</button>
+          </div>
+          <div class="cat-info">
+            <div><h3>小荳</h3><span>3 歲 · 母</span></div>
+            <p>咖啡廳的小偵探，最愛追著逗貓棒跑來跑去。</p>
+            <button class="cat-more" type="button" data-cat="小荳">認識小荳 <span>→</span></button>
+          </div>
+        </article>
+
+        <article class="cat-card" data-type="kitten">
+          <div class="cat-photo">
+            <img src="https://images.unsplash.com/photo-1595433707802-6b2626ef1c91?auto=format&fit=crop&w=900&q=85" alt="小灰貓奶茶">
+            <span class="status">黏人小跟班</span>
+            <button class="heart" type="button" aria-label="收藏奶茶" aria-pressed="false">♡</button>
+          </div>
+          <div class="cat-info">
+            <div><h3>奶茶</h3><span>8 月 · 公</span></div>
+            <p>會在你看書時安靜陪伴，是最貼心的閱讀夥伴。</p>
+            <button class="cat-more" type="button" data-cat="奶茶">認識奶茶 <span>→</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image" role="img" aria-label="咖啡與貓咪的溫馨角落">
+        <div class="quote-card">
+          <span>「</span>
+          <p>我們相信，每一次相遇<br>都值得被好好珍惜。</p>
+        </div>
+      </div>
+      <div class="story-content">
+        <p class="eyebrow">OUR STORY</p>
+        <h2>不只是咖啡廳<br>也是一段緣分的開始</h2>
+        <p>喵然生活是一間結合咖啡與領養的庇護空間。我們希望每隻貓咪都能在等待認養的日子裡，得到充足的陪伴、安全的生活，以及被愛的準備。</p>
+        <p>來喝一杯手沖咖啡，坐下來和牠們聊聊；也許不經意的相視一笑，就是牠找家的開始。</p>
+        <a class="text-link dark" href="#visit">了解我們的領養方式 <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div>
+        <p class="eyebrow">COME SAY HELLO</p>
+        <h2>留一個下午，<br>給你和牠們。</h2>
+      </div>
+      <form class="visit-form" id="visit-form">
+        <label>
+          <span>姓名</span>
+          <input type="text" name="name" placeholder="怎麼稱呼你" required>
+        </label>
+        <label>
+          <span>想來訪的日期</span>
+          <input type="date" name="date" required>
+        </label>
+        <button class="button button-dark" type="submit">預約來訪 <span>→</span></button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M9 19 13 6l9 8h5l9-8 3 13c3 6 1 15-7 19-7 4-19 2-24-5-4-6-3-11-0-14Z"/><path d="M18 28c2 2 4 3 6 3s4-1 6-3M21 22l3 2 3-2M18 36c3 2 9 2 12 0"/></svg>
+      </span>
+      <span><strong>喵然生活</strong><small>CATS &amp; COFFEE</small></span>
+    </a>
+    <p>台北市 · 週二至週日 11:00—19:00</p>
+    <p>Instagram · Facebook · © 2026 喵然生活</p>
+  </footer>
+
+  <dialog class="cat-dialog" id="cat-dialog">
+    <button class="dialog-close" type="button" aria-label="關閉">×</button>
+    <p class="eyebrow">WAITING FOR YOU</p>
+    <h2 id="dialog-title">認識牠</h2>
+    <p id="dialog-copy">想認識牠嗎？歡迎預約到咖啡廳親自相見！</p>
+    <a class="button button-dark" href="#visit" id="dialog-visit">預約見面 <span>→</span></a>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
